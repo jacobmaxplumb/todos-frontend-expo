@@ -1,0 +1,14 @@
+{
+  "todos": [
+    {
+      "id": "1",
+      "text": "get food",
+      "completed": false
+    },
+    {
+      "id": "0ca3",
+      "text": "some other item",
+      "completed": false
+    }
+  ]
+}
